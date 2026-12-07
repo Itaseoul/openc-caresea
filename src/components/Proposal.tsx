@@ -4,7 +4,7 @@ import Dashboard from "@/components/Dashboard";
 import NakdongMap from "@/components/NakdongMap";
 import LitterRiskLoop from "@/components/LitterRiskLoop";
 import HomeHeroCctv from "@/components/HomeHeroCctv";
-import MembersRow from "@/components/MembersRow";
+import MembersRow, { MEMBERS } from "@/components/MembersRow";
 import Reveal from "@/components/Reveal";
 import SectionNav from "@/components/SectionNav";
 
@@ -189,7 +189,7 @@ export default function Proposal() {
               {[
                 { v: "3", l: "실증 후보 소하천" },
                 { v: "4", l: "공개데이터 연동" },
-                { v: "9", l: "함께하는 멤버" },
+                { v: String(MEMBERS.length), l: "함께하는 멤버" },
               ].map((s) => (
                 <div key={s.l} className="flex items-baseline gap-1.5">
                   <span className="text-xl font-extrabold tabular-nums text-white">{s.v}</span>
